@@ -315,15 +315,25 @@ input[type="range"].sap-range::-moz-range-thumb {
 .faq-answer {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 300ms ease;
+  opacity: 0;
+  transition: grid-template-rows 280ms ease, opacity 220ms ease;
 }
 
 .faq-item.open .faq-answer {
   grid-template-rows: 1fr;
+  opacity: 1;
 }
 
 .faq-answer > div {
   overflow: hidden;
+  min-height: 0;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  transition: padding-bottom 280ms ease;
+}
+
+.faq-item.open .faq-answer > div {
+  padding-bottom: 1rem !important;
 }
 
 .faq-icon {
