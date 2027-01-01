@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — Siddharth Auto Products</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script src="tailwind.config.js?v=4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-white text-[#1E2023] antialiased">
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 ref-header">
+      <div class="max-w-[1160px] mx-auto px-5 h-[68px] flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+          <img src="images/logo.png" alt="Siddharth Auto Products" class="h-9 w-auto object-contain">
+          <div class="leading-tight">
+            <div class="font-bold text-[15px] text-[#1E2023]">Siddharth</div>
+            <div class="text-[11px] font-medium text-[#5F6672] -mt-0.5">Auto Products</div>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7 whitespace-nowrap">
+          <a href="index.html" class="ref-nav-link">Home</a>
+          <a href="about.html" class="ref-nav-link">About Us</a>
+          <a href="products.html" aria-current="page" class="ref-nav-link">Products</a>
+          <a href="applications.html" class="ref-nav-link">Applications</a>
+          <a href="why-us.html" class="ref-nav-link">Why Us</a>
+          <a href="contact.html" class="ref-nav-link">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <a href="quote.html" class="hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-semibold text-white whitespace-nowrap shadow-md hover:brightness-105 transition-all" style="background: linear-gradient(90deg, #FF9D26 0%, #EA780C 100%);">
+            <span>Get a Quote</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md border border-gray-200 text-[#1E2023]">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-gray-100 bg-white px-5 py-3">
+        <nav class="flex flex-col gap-1">
+          <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Home</a>
+          <a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">About Us</a>
+          <a href="products.html" class="px-3 py-2 rounded-md text-sm font-medium bg-[#FFF4E6] text-[#E0750B]">Products</a>
+          <a href="applications.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Applications</a>
+          <a href="why-us.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Why Us</a>
+          <a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Contact</a>
+          <a href="quote.html" class="btn-orange-pill mt-2 w-full">Get a Quote &rarr;</a>
+        </nav>
+      </div>
+    </header>
+    <main class="flex-1">
+      <section class="relative bg-[#1E2023] text-white overflow-hidden">
+        <img src="images/matte_black_rollers_trio.png" alt="" class="absolute inset-y-0 right-0 w-full md:w-[62%] h-full object-cover object-center opacity-35 md:opacity-100 pointer-events-none">
+        <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(108deg, #1C1D20 0%, #1C1D20 42%, rgba(28,29,32,0.88) 49%, rgba(28,29,32,0.22) 74%, rgba(28,29,32,0.12) 100%);"></div>
+        <div class="hidden md:block absolute -top-16 -bottom-16 left-[44%] w-[3px] rotate-[19deg] pointer-events-none" style="background: linear-gradient(180deg, #FFBE2E 0%, #EA780C 100%); opacity: 0.9;"></div>
+        <div class="relative z-10 max-w-[1160px] mx-auto px-5 py-16 md:py-20">
+          <div class="max-w-[510px]">
+            <h1 class="hero-anim font-extrabold text-[34px] md:text-[44px] leading-[1.1] tracking-[-0.025em] text-white">Our Products</h1>
+            <p class="hero-anim hero-anim-2 mt-3.5 text-[15px] md:text-[16px] text-white/78 leading-relaxed">Precision. Durability. Performance.</p>
+            <div class="hero-anim hero-anim-3"></div>
+          </div>
+        </div>
+      </section>      <div class="max-w-[1160px] mx-auto px-5 pt-5 text-[12px] text-[#7A8089]">
+        <a href="index.html" class="hover:text-[#E0750B]">Home</a>
+        <span class="mx-1.5">&rsaquo;</span>
+        <span class="text-[#1E2023] font-medium">Products</span>
+      </div>
+      <section class="py-14 bg-white">
+        <div class="max-w-[1160px] mx-auto px-5 grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+          <div class="md:col-span-6 reveal reveal-left">
+            <span class="ref-eyebrow">Flagship Line</span>
+            <h2 class="font-bold text-[28px] md:text-[34px] text-[#1E2023] mt-1">Steel Conveyor Rollers</h2>
+            <p class="text-[14.5px] text-[#5F6672] leading-relaxed mt-3">High-quality steel rollers and complete troughing idler frame assemblies, manufactured strictly to custom sizes for smooth, balanced, low-friction conveyor operations.</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="quote.html" class="btn-orange-pill"><span>Get a Quote</span><span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+              <button type="button" id="open-3d-modal" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#1E2023] text-[#1E2023] text-[13.5px] font-semibold hover:bg-[#1E2023] hover:text-white transition-all">
+                <span class="material-symbols-outlined text-[17px] text-[#F5931E]">deployed_code</span>
+                <span>Inspect 3D Model</span>
+              </button>
+            </div>
+          </div>
+          <div class="md:col-span-6 reveal reveal-right">
+            <div class="bg-[#F6F6F6] p-6 rounded-2xl border border-gray-200">
+              <img src="images/black_coated_rollers_pair.png" alt="Glossy Black Coated Steel Conveyor Rollers" class="w-full max-h-[280px] object-contain mx-auto">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Features -->
+      <section class="py-11 bg-[#FAFAFA] border-y border-gray-100">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <h2 class="font-bold text-[22px] mb-6">Key Features</h2>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="ref-card p-5 flex flex-col items-center text-center gap-2"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">straighten</span></span><span class="font-semibold text-[13.5px]">Custom Sizes</span></div>
+            <div class="ref-card p-5 flex flex-col items-center text-center gap-2"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">shield</span></span><span class="font-semibold text-[13.5px]">High Durability</span></div>
+            <div class="ref-card p-5 flex flex-col items-center text-center gap-2"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">autorenew</span></span><span class="font-semibold text-[13.5px]">Smooth Operation</span></div>
+            <div class="ref-card p-5 flex flex-col items-center text-center gap-2"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">build_circle</span></span><span class="font-semibold text-[13.5px]">Low Maintenance</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Complete Product Lineup (ALL 4 Uploaded Photos + Additional Lines!) -->
+      <section class="py-16 bg-white">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <span class="ref-eyebrow">Full Catalogue</span>
+          <h2 class="font-bold text-[26px] md:text-[30px] mt-1 mb-7">Roller Types &amp; Frame Assemblies</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="ref-card overflow-hidden flex flex-col">
+              <div class="bg-[#F6F6F6] p-4 h-52 flex items-center justify-center"><img src="images/black_coated_rollers_pair.png" alt="Black Coated Steel Rollers" class="max-h-full object-contain"></div>
+              <div class="p-5 flex-1 flex flex-col justify-between"><div><h3 class="font-bold text-[17px]">Black Coated Steel Rollers</h3><p class="text-[13px] text-[#6B7280] mt-1.5">Glossy epoxy-coated shells with EN8 machined shafts for general &amp; bulk duty.</p></div><a href="quote.html?spec=Black+Coated+Steel+Rollers" class="text-[13px] font-semibold text-[#E0750B] mt-4 inline-block">Request Quote &rarr;</a></div>
+            </div>
+            <div class="ref-card overflow-hidden flex flex-col">
+              <div class="bg-[#F6F6F6] p-4 h-52 flex items-center justify-center"><img src="images/matte_black_rollers_trio.png" alt="Matte Black Labyrinth-Seal Rollers" class="max-h-full object-contain"></div>
+              <div class="p-5 flex-1 flex flex-col justify-between"><div><h3 class="font-bold text-[17px]">Labyrinth-Seal Rollers</h3><p class="text-[13px] text-[#6B7280] mt-1.5">Matte black heavy-duty rollers with multi-lip dust seals for harsh environments.</p></div><a href="quote.html?spec=Labyrinth-Seal+Rollers" class="text-[13px] font-semibold text-[#E0750B] mt-4 inline-block">Request Quote &rarr;</a></div>
+            </div>
+            <div class="ref-card overflow-hidden flex flex-col">
+              <div class="bg-[#F6F6F6] h-52 overflow-hidden"><img src="images/troughing_idler_frames.jpg" alt="3-Roll Troughing Idler Frames" class="w-full h-full object-cover"></div>
+              <div class="p-5 flex-1 flex flex-col justify-between"><div><h3 class="font-bold text-[17px]">3-Roll Troughing Idler Frames</h3><p class="text-[13px] text-[#6B7280] mt-1.5">Powder-coated blue brackets pre-loaded with 3 precision black steel rollers.</p></div><a href="quote.html?spec=3-Roll+Troughing+Idler+Frames" class="text-[13px] font-semibold text-[#E0750B] mt-4 inline-block">Request Quote &rarr;</a></div>
+            </div>
+            <div class="ref-card overflow-hidden flex flex-col">
+              <div class="bg-white p-4 h-52 flex items-center justify-center border-b border-gray-100"><img src="images/blue_idler_carrier.jpg" alt="Dual-Frame Idler Carrier" class="max-h-full object-contain"></div>
+              <div class="p-5 flex-1 flex flex-col justify-between"><div><h3 class="font-bold text-[17px]">Dual-Frame Idler Carriers</h3><p class="text-[13px] text-[#6B7280] mt-1.5">Reinforced steel twin-frame assemblies for high-tonnage mining &amp; quarry belts.</p></div><a href="quote.html?spec=Dual-Frame+Idler+Carrier" class="text-[13px] font-semibold text-[#E0750B] mt-4 inline-block">Request Quote &rarr;</a></div>
+            </div>
+            <div class="ref-card overflow-hidden flex flex-col">
+              <div class="bg-[#F6F6F6] h-52 overflow-hidden"><img src="images/roller_impact_disc.jpg" alt="Impact Disc Rollers" class="w-full h-full object-cover"></div>
+              <div class="p-5 flex-1 flex flex-col justify-between"><div><h3 class="font-bold text-[17px]">Impact Rubber Disc Rollers</h3><p class="text-[13px] text-[#6B7280] mt-1.5">Shock-absorbing rubber rings designed to protect belts under drop chutes.</p></div><a href="quote.html?spec=Impact+Rubber+Disc+Rollers" class="text-[13px] font-semibold text-[#E0750B] mt-4 inline-block">Request Quote &rarr;</a></div>
+            </div>
+            <div class="ref-card overflow-hidden flex flex-col">
+              <div class="bg-[#F6F6F6] h-52 overflow-hidden"><img src="images/roller_return_spiral.jpg" alt="Spiral Return Rollers" class="w-full h-full object-cover"></div>
+              <div class="p-5 flex-1 flex flex-col justify-between"><div><h3 class="font-bold text-[17px]">Spiral Self-Cleaning Rollers</h3><p class="text-[13px] text-[#6B7280] mt-1.5">Helical rubber spirals that shed wet fines and sticky carryback automatically.</p></div><a href="quote.html?spec=Spiral+Return+Rollers" class="text-[13px] font-semibold text-[#E0750B] mt-4 inline-block">Request Quote &rarr;</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Specifications Table + Batch Image -->
+      <section class="py-14 bg-[#FAFAFA] border-t border-gray-100">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <h2 class="font-bold text-[24px] mb-6">Technical Specifications</h2>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+            <div class="lg:col-span-7 overflow-hidden rounded-xl border border-gray-200 bg-white">
+              <table class="w-full text-left text-[13.5px]">
+                <tbody class="divide-y divide-gray-200">
+                  <tr><th class="px-5 py-3.5 font-semibold w-48 bg-[#F7F7F7]">Material</th><td class="px-5 py-3.5 text-[#5F6672]">High-Grade ERW Steel (IS 2062 / EN8 Shafts)</td></tr>
+                  <tr><th class="px-5 py-3.5 font-semibold bg-[#F7F7F7]">Diameter Range</th><td class="px-5 py-3.5 text-[#5F6672]">25 mm – 150 mm (Custom up to 219 mm)</td></tr>
+                  <tr><th class="px-5 py-3.5 font-semibold bg-[#F7F7F7]">Length Range</th><td class="px-5 py-3.5 text-[#5F6672]">50 mm – 3000 mm</td></tr>
+                  <tr><th class="px-5 py-3.5 font-semibold bg-[#F7F7F7]">Bearing Type</th><td class="px-5 py-3.5 text-[#5F6672]">6201, 6202, 6205, 6306 &amp; Custom</td></tr>
+                  <tr><th class="px-5 py-3.5 font-semibold bg-[#F7F7F7]">Shaft End Styles</th><td class="px-5 py-3.5 text-[#5F6672]">Flat, Milled Slot, Threaded, Spring-Loaded</td></tr>
+                  <tr><th class="px-5 py-3.5 font-semibold bg-[#F7F7F7]">Surface Finish</th><td class="px-5 py-3.5 text-[#5F6672]">Black Epoxy / Industrial Blue / Galvanized / Polished</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="lg:col-span-5">
+              <img src="images/hero_steel_rollers.jpg" alt="Steel roller batch" class="w-full h-full min-h-[240px] rounded-xl object-cover border border-gray-200 shadow-sm">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive 3D Modal -->
+      <div id="modal-3d" hidden class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div class="bg-[#16171A] border border-[#F5931E]/40 rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl">
+          <div class="px-5 py-3.5 border-b border-white/10 flex items-center justify-between text-white">
+            <div class="font-bold text-[15px] flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E]">deployed_code</span>Interactive 3D Conveyor Roller</div>
+            <button id="close-3d-modal" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-[#F5931E] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">close</span></button>
+          </div>
+          <div id="modal-3d-stage" class="w-full h-[360px] bg-[#16171A]"></div>
+          <div class="px-5 py-3.5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 bg-[#1E2023]">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-mtype="carrying" class="m3d-btn px-3 py-1.5 rounded-full text-[12px] font-semibold bg-[#F5931E] text-white">Carrying</button>
+              <button type="button" data-mtype="impact" class="m3d-btn px-3 py-1.5 rounded-full text-[12px] bg-white/10 text-white/80">Impact</button>
+              <button type="button" data-mtype="return" class="m3d-btn px-3 py-1.5 rounded-full text-[12px] bg-white/10 text-white/80">Return Spiral</button>
+              <button type="button" data-mtype="gravity" class="m3d-btn px-3 py-1.5 rounded-full text-[12px] bg-white/10 text-white/80">Gravity</button>
+            </div>
+            <button type="button" id="m3d-explode" class="px-3.5 py-1.5 rounded-full text-[12px] border border-[#F5931E] text-[#F5931E] hover:bg-[#F5931E] hover:text-white font-semibold transition-all">Explode View</button>
+          </div>
+        </div>
+      </div>
+      <section class="ref-cta-strip text-white">
+        <div class="relative max-w-[1160px] mx-auto px-5 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+          <div>
+            <h2 class="font-bold text-[21px] md:text-[24px] text-white">Need a Custom Solution?</h2>
+            <p class="text-[13.5px] text-white/70 mt-1">Our team can manufacture rollers as per your specific requirements.</p>
+          </div>
+          <a href="contact.html" class="btn-orange-pill whitespace-nowrap shrink-0 relative z-10">
+            <span>Contact Us</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-[#1B1C1F] text-white/80">
+      <div class="max-w-[1160px] mx-auto px-5 py-8 flex flex-col md:flex-row items-center justify-between gap-5">
+        <div class="flex items-center gap-2.5 shrink-0">
+          <div class="bg-white rounded-md p-1"><img src="images/logo.png" alt="SAP" class="h-6 w-auto"></div>
+          <div class="leading-tight">
+            <div class="font-bold text-[13px] text-white">Siddharth</div>
+            <div class="text-[10px] text-white/60 -mt-0.5">Auto Products</div>
+          </div>
+        </div>
+        <nav class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[12px] text-white/70">
+          <a href="index.html" class="hover:text-[#F5931E]">Home</a>
+          <a href="about.html" class="hover:text-[#F5931E]">About Us</a>
+          <a href="products.html" class="hover:text-[#F5931E]">Products</a>
+          <a href="applications.html" class="hover:text-[#F5931E]">Applications</a>
+          <a href="why-us.html" class="hover:text-[#F5931E]">Why Us</a>
+          <a href="contact.html" class="hover:text-[#F5931E]">Contact</a>
+          <a href="quote.html" class="hover:text-[#F5931E]">Get a Quote</a>
+        </nav>
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[12px] text-white/75">
+          <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-[#F5931E]">mail</span>info@siddharthautoproducts.in</span>
+          <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-[#F5931E]">call</span>+91 98765 43210</span>
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <div class="max-w-[1160px] mx-auto px-5 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-[10.5px] text-white/45 tracking-wide">
+          <span>&copy; 2027 Siddharth Auto Products. All Rights Reserved.</span>
+          <span class="uppercase tracking-[0.12em]">Engineering Solutions for a Smoother Tomorrow</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js?v=4"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="roller3d.js"></script>
+  <script>
+    (function () {
+      var modal = document.getElementById('modal-3d');
+      var stage = document.getElementById('modal-3d-stage');
+      var viewer = null;
+      document.getElementById('open-3d-modal').addEventListener('click', function () {
+        modal.removeAttribute('hidden');
+        if (!viewer && window.SAPRoller3D) {
+          viewer = window.SAPRoller3D(stage, { type: 'carrying', od: 114, length: 820, autoRotate: true });
+        }
+      });
+      document.getElementById('close-3d-modal').addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+      modal.addEventListener('click', function (e) { if (e.target === modal) modal.setAttribute('hidden', ''); });
+      document.querySelectorAll('.m3d-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('.m3d-btn').forEach(function (x) { x.className = 'm3d-btn px-3 py-1.5 rounded-full text-[12px] bg-white/10 text-white/80'; });
+          b.className = 'm3d-btn px-3 py-1.5 rounded-full text-[12px] font-semibold bg-[#F5931E] text-white';
+          if (viewer) viewer.setType(b.getAttribute('data-mtype'));
+        });
+      });
+      document.getElementById('m3d-explode').addEventListener('click', function () {
+        if (!viewer) return;
+        this.textContent = viewer.toggleExploded() ? 'Assemble View' : 'Explode View';
+      });
+    })();
+  </script>
+</body>
+</html>

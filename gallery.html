@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Siddharth Auto Products</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="tailwind.config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-sap-cream text-sap-black antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Dark Glass Header -->
+    <header class="sticky top-0 z-40 sap-header">
+      <div class="max-w-[1280px] mx-auto px-5 md:px-8 h-20 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-3 shrink-0 group">
+          <div class="sap-logo-badge"><img src="images/logo.png" alt="Siddharth Auto Products logo" class="h-9 w-auto object-contain"></div>
+          <div class="flex flex-col">
+            <span class="font-headline font-bold text-[17px] tracking-tight text-white leading-tight group-hover:text-brand-amber transition-colors">Siddharth Auto Products</span>
+            <span class="font-mono text-[10px] tracking-[0.18em] text-brand-amber/90 uppercase">Precision Conveyor Rollers</span>
+          </div>
+        </a>
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-8 whitespace-nowrap">
+          <a href="index.html" class="sap-nav-link text-[14px] font-medium">Home</a>
+          <a href="products.html" class="sap-nav-link text-[14px] font-medium">Products</a>
+          <a href="about.html" class="sap-nav-link text-[14px] font-medium">About Us</a>
+          <a href="gallery.html" aria-current="page" class="sap-nav-link text-[14px] font-medium">Gallery</a>
+          <a href="contact.html" class="sap-nav-link text-[14px] font-medium">Contact Us</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="contact.html" class="hidden sm:inline-flex whitespace-nowrap shrink-0 items-center gap-2 sap-btn-amber px-5 py-2.5 rounded-sm text-[13px] tracking-wide">
+            <span>Request Custom Quote</span>
+            <span class="material-symbols-outlined text-[16px]">north_east</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm bg-white/10 text-white border border-white/15">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+        </div>
+      </div>
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-white/10 bg-sap-obsidian px-5 py-4">
+        <nav class="flex flex-col gap-1.5">
+          <a href="index.html" class="px-3.5 py-2.5 rounded-sm text-white/80 text-[14px]">Home</a>
+          <a href="products.html" class="px-3.5 py-2.5 rounded-sm text-white/80 text-[14px]">Products</a>
+          <a href="about.html" class="px-3.5 py-2.5 rounded-sm text-white/80 text-[14px]">About Us</a>
+          <a href="gallery.html" aria-current="page" class="px-3.5 py-2.5 rounded-sm bg-brand-amber/15 text-brand-amber border-l-2 border-brand-amber font-medium text-[14px]">Gallery</a>
+          <a href="contact.html" class="px-3.5 py-2.5 rounded-sm text-white/80 text-[14px]">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Dark Editorial Hero -->
+      <section class="sap-hero-bg text-white relative overflow-hidden">
+        <div class="absolute inset-0 sap-grid-dark opacity-55 pointer-events-none"></div>
+        <div class="relative max-w-[1280px] mx-auto px-5 md:px-8 py-14 md:py-18 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-2xl reveal is-visible">
+            <div class="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.18em] text-brand-amber uppercase mb-3">
+              <span class="w-6 h-[2px] sap-gradient inline-block"></span>
+              Shop Floor &amp; Finished Batches
+            </div>
+            <h1 class="font-display font-bold text-[36px] md:text-[52px] leading-[1.05] tracking-[-0.03em]">
+              Inside the <span class="sap-gradient-text">SAP Workshop</span>
+            </h1>
+          </div>
+
+          <div role="tablist" aria-label="Gallery categories" class="flex flex-wrap items-center gap-2 reveal is-visible stagger-1">
+            <button role="tab" data-filter="all" aria-selected="true" class="gallery-tab px-4 py-2 rounded-full text-[13px] font-semibold bg-brand-amber text-sap-black transition-all">All (8)</button>
+            <button role="tab" data-filter="machining" aria-selected="false" class="gallery-tab px-4 py-2 rounded-full text-[13px] font-medium bg-white/10 text-white/80 hover:bg-white/20 transition-all">Machining</button>
+            <button role="tab" data-filter="products" aria-selected="false" class="gallery-tab px-4 py-2 rounded-full text-[13px] font-medium bg-white/10 text-white/80 hover:bg-white/20 transition-all">Finished Rollers</button>
+            <button role="tab" data-filter="quality" aria-selected="false" class="gallery-tab px-4 py-2 rounded-full text-[13px] font-medium bg-white/10 text-white/80 hover:bg-white/20 transition-all">Quality Control</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CREATIVE ASYMMETRIC BENTO MASONRY GALLERY -->
+      <section class="py-section bg-sap-cream sap-grid-light">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8">
+          <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-12 auto-rows-[240px] gap-4">
+
+            <!-- Feature 1: 7 cols x 2 rows -->
+            <article data-category="products" class="gallery-item sap-bracket group md:col-span-7 md:row-span-2 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-1">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="0" data-src="images/hero_steel_rollers.jpg" data-title="Precision Steel Roller Batch" data-caption="Custom face-length ERW steel rollers ready for dispatch to bulk handling plants.">
+                <img src="images/hero_steel_rollers.jpg" alt="Precision Steel Roller Batch" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
+                <span class="absolute top-4 left-4 font-mono text-[10px] uppercase tracking-widest px-3 py-1 rounded-full bg-brand-amber text-sap-black font-bold">Featured Batch</span>
+                <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
+                  <div>
+                    <h3 class="font-display font-bold text-[24px] text-white">Precision Steel Roller Batch</h3>
+                    <p class="text-[13px] text-white/75 mt-0.5">Custom face-length ERW steel rollers ready for dispatch</p>
+                  </div>
+                  <span class="w-10 h-10 rounded-full bg-white/15 backdrop-blur-md border border-brand-amber/60 text-brand-amber inline-flex items-center justify-center shrink-0 group-hover:bg-brand-amber group-hover:text-sap-black transition-all">
+                    <span class="material-symbols-outlined text-[20px]">zoom_in</span>
+                  </span>
+                </div>
+              </button>
+            </article>
+
+            <!-- Tile 2: 5 cols x 1 row -->
+            <article data-category="machining" class="gallery-item sap-bracket group md:col-span-5 md:row-span-1 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-2">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="1" data-src="images/factory_cnc_machining.jpg" data-title="CNC Shaft Turning Bay" data-caption="Automated EN8 steel shaft machining held within ±0.02 mm bearing seat tolerance.">
+                <img src="images/factory_cnc_machining.jpg" alt="CNC Shaft Turning Bay" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent"></div>
+                <div class="absolute bottom-4 left-5 right-5">
+                  <span class="font-mono text-[10px] text-brand-amber uppercase tracking-wider">Machining</span>
+                  <h3 class="font-display font-bold text-[19px] text-white">CNC Shaft Turning Bay</h3>
+                </div>
+              </button>
+            </article>
+
+            <!-- Tile 3: 5 cols x 1 row -->
+            <article data-category="machining" class="gallery-item sap-bracket group md:col-span-5 md:row-span-1 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-3">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="2" data-src="images/gallery_welding_assembly.jpg" data-title="360° Bearing Housing Welding" data-caption="Concentric MIG/TIG welding cell joining pressed housings to heavy-duty shells.">
+                <img src="images/gallery_welding_assembly.jpg" alt="360 degree welding assembly" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent"></div>
+                <div class="absolute bottom-4 left-5 right-5">
+                  <span class="font-mono text-[10px] text-brand-amber uppercase tracking-wider">Welding Cell</span>
+                  <h3 class="font-display font-bold text-[19px] text-white">360&deg; Housing Welding</h3>
+                </div>
+              </button>
+            </article>
+
+            <!-- Tile 4: 4 cols x 2 rows -->
+            <article data-category="quality" class="gallery-item sap-bracket group md:col-span-4 md:row-span-2 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-1">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="3" data-src="images/factory_quality_inspection.jpg" data-title="TIR Runout Quality Bench" data-caption="Dial-gauge runout verification ensuring every roller meets ≤ 0.05 mm concentricity.">
+                <img src="images/factory_quality_inspection.jpg" alt="Quality Inspection Bench" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent"></div>
+                <div class="absolute bottom-5 left-5 right-5">
+                  <span class="font-mono text-[10px] text-brand-amber uppercase tracking-wider">Quality Control</span>
+                  <h3 class="font-display font-bold text-[22px] text-white">TIR Inspection Bench</h3>
+                  <p class="text-[12px] text-white/70 mt-1">100% batch verification before dispatch</p>
+                </div>
+              </button>
+            </article>
+
+            <!-- Tile 5: 4 cols x 1 row -->
+            <article data-category="products" class="gallery-item sap-bracket group md:col-span-4 md:row-span-1 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-2">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="4" data-src="images/roller_carrying_idler.jpg" data-title="Carrying Idler Assembly" data-caption="Heavy-duty troughing idler rollers with multi-lip labyrinth seals.">
+                <img src="images/roller_carrying_idler.jpg" alt="Carrying Idler Assembly" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-4"><h3 class="font-display font-bold text-[18px] text-white">Carrying Idlers</h3></div>
+              </button>
+            </article>
+
+            <!-- Tile 6: 4 cols x 1 row -->
+            <article data-category="products" class="gallery-item sap-bracket group md:col-span-4 md:row-span-1 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-3">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="5" data-src="images/roller_impact_disc.jpg" data-title="Impact Rubber Disc Rollers" data-caption="High-durometer shock-absorbing rubber rings for mining & quarry load chutes.">
+                <img src="images/roller_impact_disc.jpg" alt="Impact Disc Rollers" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-4"><h3 class="font-display font-bold text-[18px] text-white">Impact Disc Rollers</h3></div>
+              </button>
+            </article>
+
+            <!-- Tile 7: 4 cols x 1 row -->
+            <article data-category="products" class="gallery-item sap-bracket group md:col-span-4 md:row-span-1 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-2">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="6" data-src="images/roller_return_spiral.jpg" data-title="Spiral Return Rollers" data-caption="Self-cleaning helical rubber rings preventing material carryback on return belts.">
+                <img src="images/roller_return_spiral.jpg" alt="Spiral Return Rollers" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-4"><h3 class="font-display font-bold text-[18px] text-white">Spiral Return Rollers</h3></div>
+              </button>
+            </article>
+
+            <!-- Tile 8: 4 cols x 1 row -->
+            <article data-category="products" class="gallery-item sap-bracket group md:col-span-4 md:row-span-1 relative rounded-md overflow-hidden bg-sap-black border border-black/10 reveal stagger-3">
+              <button type="button" class="lightbox-trigger w-full h-full text-left relative block" data-index="7" data-src="images/roller_gravity_custom.jpg" data-title="Gravity & Custom Rollers" data-caption="Spring-loaded zinc-plated rollers for OEM assembly & packaging conveyors.">
+                <img src="images/roller_gravity_custom.jpg" alt="Gravity and Custom Rollers" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-4"><h3 class="font-display font-bold text-[18px] text-white">Gravity &amp; Custom</h3></div>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Upgraded Lightbox with Next / Prev & Keyboard Navigation -->
+    <div id="gallery-lightbox" hidden class="fixed inset-0 z-50 bg-black/92 backdrop-blur-md flex items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="relative max-w-5xl w-full flex flex-col gap-4">
+        <div class="flex items-center justify-between text-white">
+          <span id="lightbox-counter" class="font-mono text-[12px] text-brand-amber">1 / 8</span>
+          <button id="lightbox-close" type="button" aria-label="Close lightbox" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-amber hover:text-sap-black inline-flex items-center justify-center transition-all">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <div class="relative rounded-md overflow-hidden border border-white/15 bg-sap-black">
+          <img id="lightbox-img" src="" alt="" class="w-full max-h-[68vh] object-contain mx-auto">
+          <button id="lightbox-prev" type="button" aria-label="Previous photo" class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/60 border border-white/20 text-white hover:bg-brand-amber hover:text-sap-black inline-flex items-center justify-center transition-all">
+            <span class="material-symbols-outlined">chevron_left</span>
+          </button>
+          <button id="lightbox-next" type="button" aria-label="Next photo" class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/60 border border-white/20 text-white hover:bg-brand-amber hover:text-sap-black inline-flex items-center justify-center transition-all">
+            <span class="material-symbols-outlined">chevron_right</span>
+          </button>
+        </div>
+
+        <div class="text-white">
+          <h3 id="lightbox-title" class="font-display font-bold text-[22px]"></h3>
+          <p id="lightbox-caption" class="text-[14px] text-white/70 mt-0.5"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Brand Footer -->
+    <footer class="bg-sap-black text-white/75 border-t-[3px] border-brand-amber">
+      <div class="max-w-[1280px] mx-auto px-5 md:px-8 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
+        <div class="md:col-span-5 flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <div class="sap-logo-badge"><img src="images/logo.png" alt="Siddharth Auto Products logo" class="h-8 w-auto"></div>
+            <span class="font-display font-bold text-[19px] text-white">Siddharth Auto Products</span>
+          </div>
+          <p class="text-[14px] text-white/60 max-w-sm leading-relaxed">Custom-sized steel conveyor rollers, carrying idlers, impact disc rollers, return spirals, and precision CNC shafts.</p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-2.5">
+          <span class="font-mono text-[11px] tracking-[0.16em] text-brand-amber uppercase mb-1">Navigation</span>
+          <a href="index.html" class="text-[14px] text-white/70 hover:text-brand-amber">Home</a>
+          <a href="products.html" class="text-[14px] text-white/70 hover:text-brand-amber">Products &amp; 3D Studio</a>
+          <a href="about.html" class="text-[14px] text-white/70 hover:text-brand-amber">About Us</a>
+          <a href="gallery.html" class="text-[14px] text-white/70 hover:text-brand-amber">Gallery</a>
+          <a href="contact.html" class="text-[14px] text-white/70 hover:text-brand-amber">Contact Us</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-2.5">
+          <span class="font-mono text-[11px] tracking-[0.16em] text-brand-amber uppercase mb-1">Plant &amp; Sales Desk</span>
+          <p class="text-[14px] text-white/70">Plot B-42, Bhosari MIDC Industrial Area, Pune 411026, Maharashtra, India</p>
+          <p class="font-mono text-[14px] text-white">+91 20 2712 4890</p>
+          <p class="text-[14px] text-brand-amber">sales@siddharthautoproducts.com</p>
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <div class="max-w-[1280px] mx-auto px-5 md:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-[12px] text-white/50">
+          <span>&copy; 2026 Siddharth Auto Products. All rights reserved.</span>
+          <span class="font-mono text-brand-amber/80">IS 8598 &bull; DIN 22112 ALIGNED</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.gallery-tab');
+      var items = document.querySelectorAll('.gallery-item');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'gallery-tab px-4 py-2 rounded-full text-[13px] font-medium bg-white/10 text-white/80 hover:bg-white/20 transition-all';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'gallery-tab px-4 py-2 rounded-full text-[13px] font-semibold bg-brand-amber text-sap-black transition-all';
+
+          items.forEach(function (item) {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.removeAttribute('hidden');
+            } else {
+              item.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      var triggers = Array.from(document.querySelectorAll('.lightbox-trigger'));
+      var lightbox = document.getElementById('gallery-lightbox');
+      var lbImg = document.getElementById('lightbox-img');
+      var lbTitle = document.getElementById('lightbox-title');
+      var lbCaption = document.getElementById('lightbox-caption');
+      var lbCounter = document.getElementById('lightbox-counter');
+      var currentIdx = 0;
+
+      function openAt(idx) {
+        currentIdx = (idx + triggers.length) % triggers.length;
+        var btn = triggers[currentIdx];
+        lbImg.src = btn.getAttribute('data-src');
+        lbImg.alt = btn.getAttribute('data-title');
+        lbTitle.textContent = btn.getAttribute('data-title');
+        lbCaption.textContent = btn.getAttribute('data-caption');
+        lbCounter.textContent = (currentIdx + 1) + ' / ' + triggers.length;
+        lightbox.removeAttribute('hidden');
+      }
+
+      triggers.forEach(function (btn, idx) {
+        btn.addEventListener('click', function () { openAt(idx); });
+      });
+
+      document.getElementById('lightbox-close').addEventListener('click', function () { lightbox.setAttribute('hidden', ''); });
+      document.getElementById('lightbox-prev').addEventListener('click', function () { openAt(currentIdx - 1); });
+      document.getElementById('lightbox-next').addEventListener('click', function () { openAt(currentIdx + 1); });
+      lightbox.addEventListener('click', function (e) { if (e.target === lightbox) lightbox.setAttribute('hidden', ''); });
+      document.addEventListener('keydown', function (e) {
+        if (lightbox.hasAttribute('hidden')) return;
+        if (e.key === 'Escape') lightbox.setAttribute('hidden', '');
+        if (e.key === 'ArrowLeft') openAt(currentIdx - 1);
+        if (e.key === 'ArrowRight') openAt(currentIdx + 1);
+      });
+    })();
+  </script>
+</body>
+</html>

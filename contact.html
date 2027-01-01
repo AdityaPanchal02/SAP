@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Siddharth Auto Products</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script src="tailwind.config.js?v=4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-white text-[#1E2023] antialiased">
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 ref-header">
+      <div class="max-w-[1160px] mx-auto px-5 h-[68px] flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+          <img src="images/logo.png" alt="Siddharth Auto Products" class="h-9 w-auto object-contain">
+          <div class="leading-tight">
+            <div class="font-bold text-[15px] text-[#1E2023]">Siddharth</div>
+            <div class="text-[11px] font-medium text-[#5F6672] -mt-0.5">Auto Products</div>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7 whitespace-nowrap">
+          <a href="index.html" class="ref-nav-link">Home</a>
+          <a href="about.html" class="ref-nav-link">About Us</a>
+          <a href="products.html" class="ref-nav-link">Products</a>
+          <a href="applications.html" class="ref-nav-link">Applications</a>
+          <a href="why-us.html" class="ref-nav-link">Why Us</a>
+          <a href="contact.html" aria-current="page" class="ref-nav-link">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <a href="quote.html" class="hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-semibold text-white whitespace-nowrap shadow-md hover:brightness-105 transition-all" style="background: linear-gradient(90deg, #FF9D26 0%, #EA780C 100%);">
+            <span>Get a Quote</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md border border-gray-200 text-[#1E2023]">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-gray-100 bg-white px-5 py-3">
+        <nav class="flex flex-col gap-1">
+          <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Home</a>
+          <a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">About Us</a>
+          <a href="products.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Products</a>
+          <a href="applications.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Applications</a>
+          <a href="why-us.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Why Us</a>
+          <a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium bg-[#FFF4E6] text-[#E0750B]">Contact</a>
+          <a href="quote.html" class="btn-orange-pill mt-2 w-full">Get a Quote &rarr;</a>
+        </nav>
+      </div>
+    </header>
+    <main class="flex-1">
+      <section class="relative bg-[#1E2023] text-white overflow-hidden">
+        <img src="images/roller_carrying_idler.jpg" alt="" class="absolute inset-y-0 right-0 w-full md:w-[62%] h-full object-cover object-center opacity-35 md:opacity-100 pointer-events-none">
+        <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(108deg, #1C1D20 0%, #1C1D20 42%, rgba(28,29,32,0.88) 49%, rgba(28,29,32,0.22) 74%, rgba(28,29,32,0.12) 100%);"></div>
+        <div class="hidden md:block absolute -top-16 -bottom-16 left-[44%] w-[3px] rotate-[19deg] pointer-events-none" style="background: linear-gradient(180deg, #FFBE2E 0%, #EA780C 100%); opacity: 0.9;"></div>
+        <div class="relative z-10 max-w-[1160px] mx-auto px-5 py-16 md:py-20">
+          <div class="max-w-[510px]">
+            <h1 class="hero-anim font-extrabold text-[34px] md:text-[44px] leading-[1.1] tracking-[-0.025em] text-white">Contact Us</h1>
+            <p class="hero-anim hero-anim-2 mt-3.5 text-[15px] md:text-[16px] text-white/78 leading-relaxed">Let's Build a Stronger Business Together</p>
+            <div class="hero-anim hero-anim-3"></div>
+          </div>
+        </div>
+      </section>      <div class="max-w-[1160px] mx-auto px-5 pt-5 text-[12px] text-[#7A8089]">
+        <a href="index.html" class="hover:text-[#E0750B]">Home</a>
+        <span class="mx-1.5">&rsaquo;</span>
+        <span class="text-[#1E2023] font-medium">Contact</span>
+      </div>
+      <section class="py-12 bg-white">
+        <div class="max-w-[1160px] mx-auto px-5 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start reveal">
+          <div class="lg:col-span-5 space-y-4">
+            <div class="ref-card p-4 flex items-start gap-3.5"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">location_on</span></span><div><div class="font-bold text-[14px]">Our Location</div><div class="text-[13.5px] text-[#5F6672]">Ahmedabad, Gujarat, India</div></div></div>
+            <button type="button" data-copy="+91 98765 43210" class="ref-card p-4 flex items-start gap-3.5 text-left w-full group"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">call</span></span><div><div class="font-bold text-[14px] group-hover:text-[#E0750B]">Call Us (Click to Copy)</div><div class="text-[13.5px] text-[#5F6672]">+91 98765 43210</div></div></button>
+            <button type="button" data-copy="info@siddharthautoproducts.in" class="ref-card p-4 flex items-start gap-3.5 text-left w-full group"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">mail</span></span><div><div class="font-bold text-[14px] group-hover:text-[#E0750B]">Email Us (Click to Copy)</div><div class="text-[13.5px] text-[#5F6672]">info@siddharthautoproducts.in</div></div></button>
+            <div class="ref-card p-4 flex items-start gap-3.5"><span class="ref-icon-box"><span class="material-symbols-outlined text-[22px]">schedule</span></span><div><div class="font-bold text-[14px]">Working Hours</div><div class="text-[13.5px] text-[#5F6672]">Mon – Sat, 9:00 AM – 6:30 PM IST</div></div></div>
+            <div class="relative rounded-xl overflow-hidden border border-gray-200 bg-[#F3F4F6] h-44 flex items-center justify-center">
+              <div class="absolute inset-0 opacity-50" style="background-image: linear-gradient(30deg, #e5e7eb 12%, transparent 12.5%, transparent 87%, #e5e7eb 87.5%, #e5e7eb), linear-gradient(150deg, #e5e7eb 12%, transparent 12.5%, transparent 87%, #e5e7eb 87.5%, #e5e7eb); background-size: 40px 70px;"></div>
+              <div class="relative flex items-center gap-1.5 bg-white px-4 py-2.5 rounded-full shadow-md border border-gray-200"><span class="material-symbols-outlined text-[#E0750B] text-[20px]">location_on</span><span class="font-bold text-[13px]">Siddharth Auto Products</span></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-[#FAFAFA] border border-gray-200 rounded-2xl p-7 md:p-8 shadow-sm">
+            <h2 class="font-bold text-[22px] mb-1">Send Us a Message</h2>
+            <p class="text-[13px] text-[#6B7280] mb-5">Our team responds within 24 business hours.</p>
+            <form action="thank-you.html" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div><label class="block text-[12.5px] font-semibold mb-1.5">Name *</label><input type="text" required placeholder="Your full name" class="ref-input"></div>
+                <div><label class="block text-[12.5px] font-semibold mb-1.5">Company</label><input type="text" placeholder="Company name" class="ref-input"></div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div><label class="block text-[12.5px] font-semibold mb-1.5">Email *</label><input type="email" required placeholder="you@company.com" class="ref-input"></div>
+                <div><label class="block text-[12.5px] font-semibold mb-1.5">Phone</label><input type="tel" placeholder="+91 98765 43210" class="ref-input"></div>
+              </div>
+              <div><label class="block text-[12.5px] font-semibold mb-1.5">Your Message *</label><textarea rows="4" required placeholder="Tell us about your conveyor roller requirement..." class="ref-input"></textarea></div>
+              <button type="submit" class="btn-orange-pill"><span>Submit Enquiry</span><span class="material-symbols-outlined text-[16px]">arrow_forward</span></button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 bg-white">
+        <div class="max-w-[820px] mx-auto px-5 reveal">
+          <div class="text-center mb-9">
+            <span class="ref-eyebrow">FAQ</span>
+            <h2 class="font-bold text-[26px] md:text-[30px] mt-1">Frequently Asked Questions</h2>
+          </div>
+          <div class="space-y-3">
+            <div class="faq-item ref-card overflow-hidden open">
+              <button type="button" aria-expanded="true" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>Can you manufacture rollers in custom diameters and lengths?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">Yes. We specialize in custom-sized steel conveyor rollers ranging from 25 mm to 219 mm OD and 50 mm to 3000 mm face length, built to match your exact belt width, shaft end, and load requirement.</div></div>
+            </div>
+            <div class="faq-item ref-card overflow-hidden">
+              <button type="button" aria-expanded="false" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>Do you supply complete troughing idler frame sets with rollers?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">Yes. We supply both individual replacement rollers and complete 3-roll carrying/troughing idler frame assemblies in standard trough angles (20&deg;, 30&deg;, 35&deg;, 45&deg;) with powder-coated industrial brackets.</div></div>
+            </div>
+            <div class="faq-item ref-card overflow-hidden">
+              <button type="button" aria-expanded="false" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>What coating and bearing options are available?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">Available finishes include matte/glossy black epoxy paint, industrial blue powder coat, zinc galvanized, and polished steel. Bearings include 6201, 6202, 6204, 6205, 6306, and custom sealed series.</div></div>
+            </div>
+            <div class="faq-item ref-card overflow-hidden">
+              <button type="button" aria-expanded="false" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>How quickly can I get a quotation and dispatch?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">We send detailed quotations within 24 business hours. Standard batches typically dispatch within 5–10 working days depending on quantity and custom shaft requirements.</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-[#1B1C1F] text-white/80">
+      <div class="max-w-[1160px] mx-auto px-5 py-8 flex flex-col md:flex-row items-center justify-between gap-5">
+        <div class="flex items-center gap-2.5 shrink-0">
+          <div class="bg-white rounded-md p-1"><img src="images/logo.png" alt="SAP" class="h-6 w-auto"></div>
+          <div class="leading-tight">
+            <div class="font-bold text-[13px] text-white">Siddharth</div>
+            <div class="text-[10px] text-white/60 -mt-0.5">Auto Products</div>
+          </div>
+        </div>
+        <nav class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[12px] text-white/70">
+          <a href="index.html" class="hover:text-[#F5931E]">Home</a>
+          <a href="about.html" class="hover:text-[#F5931E]">About Us</a>
+          <a href="products.html" class="hover:text-[#F5931E]">Products</a>
+          <a href="applications.html" class="hover:text-[#F5931E]">Applications</a>
+          <a href="why-us.html" class="hover:text-[#F5931E]">Why Us</a>
+          <a href="contact.html" class="hover:text-[#F5931E]">Contact</a>
+          <a href="quote.html" class="hover:text-[#F5931E]">Get a Quote</a>
+        </nav>
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[12px] text-white/75">
+          <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-[#F5931E]">mail</span>info@siddharthautoproducts.in</span>
+          <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-[#F5931E]">call</span>+91 98765 43210</span>
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <div class="max-w-[1160px] mx-auto px-5 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-[10.5px] text-white/45 tracking-wide">
+          <span>&copy; 2027 Siddharth Auto Products. All Rights Reserved.</span>
+          <span class="uppercase tracking-[0.12em]">Engineering Solutions for a Smoother Tomorrow</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js?v=4"></script>
+
+</body>
+</html>

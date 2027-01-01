@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Siddharth Auto Products</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script src="tailwind.config.js?v=4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-white text-[#1E2023] antialiased">
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 ref-header">
+      <div class="max-w-[1160px] mx-auto px-5 h-[68px] flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+          <img src="images/logo.png" alt="Siddharth Auto Products" class="h-9 w-auto object-contain">
+          <div class="leading-tight">
+            <div class="font-bold text-[15px] text-[#1E2023]">Siddharth</div>
+            <div class="text-[11px] font-medium text-[#5F6672] -mt-0.5">Auto Products</div>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-7 whitespace-nowrap">
+          <a href="index.html" aria-current="page" class="ref-nav-link">Home</a>
+          <a href="about.html" class="ref-nav-link">About Us</a>
+          <a href="products.html" class="ref-nav-link">Products</a>
+          <a href="applications.html" class="ref-nav-link">Applications</a>
+          <a href="why-us.html" class="ref-nav-link">Why Us</a>
+          <a href="contact.html" class="ref-nav-link">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <a href="quote.html" class="hidden sm:inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13.5px] font-semibold text-white whitespace-nowrap shadow-md hover:brightness-105 transition-all" style="background: linear-gradient(90deg, #FF9D26 0%, #EA780C 100%);">
+            <span>Get a Quote</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md border border-gray-200 text-[#1E2023]">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-gray-100 bg-white px-5 py-3">
+        <nav class="flex flex-col gap-1">
+          <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium bg-[#FFF4E6] text-[#E0750B]">Home</a>
+          <a href="about.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">About Us</a>
+          <a href="products.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Products</a>
+          <a href="applications.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Applications</a>
+          <a href="why-us.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Why Us</a>
+          <a href="contact.html" class="px-3 py-2 rounded-md text-sm font-medium text-[#2F3339] hover:bg-gray-50">Contact</a>
+          <a href="quote.html" class="btn-orange-pill mt-2 w-full">Get a Quote &rarr;</a>
+        </nav>
+      </div>
+    </header>
+    <main class="flex-1">
+      <section class="relative bg-[#1E2023] text-white overflow-hidden">
+        <img src="images/hero_steel_rollers.jpg" alt="" class="absolute inset-y-0 right-0 w-full md:w-[62%] h-full object-cover object-center opacity-35 md:opacity-100 pointer-events-none">
+        <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(108deg, #1C1D20 0%, #1C1D20 42%, rgba(28,29,32,0.88) 49%, rgba(28,29,32,0.22) 74%, rgba(28,29,32,0.12) 100%);"></div>
+        <div class="hidden md:block absolute -top-16 -bottom-16 left-[44%] w-[3px] rotate-[19deg] pointer-events-none" style="background: linear-gradient(180deg, #FFBE2E 0%, #EA780C 100%); opacity: 0.9;"></div>
+        <div class="relative z-10 max-w-[1160px] mx-auto px-5 py-20 md:py-24">
+          <div class="max-w-[510px]">
+            <h1 class="hero-anim font-extrabold text-[34px] md:text-[44px] leading-[1.1] tracking-[-0.025em] text-white">Custom Size<br><span class="text-[#F5931E]">Steel Rollers</span><br><span class="text-[26px] md:text-[31px] font-semibold">for Conveyor Belts</span></h1>
+            <p class="hero-anim hero-anim-2 mt-3.5 text-[15px] md:text-[16px] text-white/78 leading-relaxed">High-quality, durable and precision-engineered rollers &amp; troughing idler frames to keep your conveyor systems running smoothly.</p>
+            <div class="hero-anim hero-anim-3"><div class="mt-6 flex flex-wrap items-center gap-3">
+              <a href="quote.html" class="btn-orange-pill"><span>Request a Quote</span><span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+              <a href="#roller-calculator" class="btn-outline-hero"><span class="material-symbols-outlined text-[17px]">calculate</span><span>Size Calculator</span></a>
+            </div></div>
+          </div>
+        </div>
+      </section>      <div class="sap-marquee py-2.5 text-[11.5px] font-bold tracking-[0.14em] uppercase" aria-hidden="true">
+        <div class="sap-marquee-track">
+          <span>Custom Steel Conveyor Rollers</span><span>&#9679;</span>
+          <span>3-Roll Troughing Idler Frames</span><span>&#9679;</span>
+          <span>Epoxy &amp; Galvanized Finishes</span><span>&#9679;</span>
+          <span>IS 8598 &amp; DIN 22112 Aligned</span><span>&#9679;</span>
+          <span>Pan-India On-Time Dispatch</span><span>&#9679;</span>
+          <span>24-Hour Quotation Turnaround</span><span>&#9679;</span>
+        </div>
+        <div class="sap-marquee-track">
+          <span>Custom Steel Conveyor Rollers</span><span>&#9679;</span>
+          <span>3-Roll Troughing Idler Frames</span><span>&#9679;</span>
+          <span>Epoxy &amp; Galvanized Finishes</span><span>&#9679;</span>
+          <span>IS 8598 &amp; DIN 22112 Aligned</span><span>&#9679;</span>
+          <span>Pan-India On-Time Dispatch</span><span>&#9679;</span>
+          <span>24-Hour Quotation Turnaround</span><span>&#9679;</span>
+        </div>
+      </div>
+      <!-- 4-Column Feature Strip -->
+      <section class="bg-white border-b border-gray-100">
+        <div class="max-w-[1160px] mx-auto px-5 py-8 grid grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="feature-hover flex items-center gap-3 reveal delay-1">
+            <span class="ref-icon-box"><span class="material-symbols-outlined text-[24px]">workspace_premium</span></span>
+            <div><div class="font-bold text-[14px]">Premium Quality</div><div class="text-[12px] text-[#6B7280]">Built for long life</div></div>
+          </div>
+          <div class="feature-hover flex items-center gap-3 reveal delay-2">
+            <span class="ref-icon-box"><span class="material-symbols-outlined text-[24px]">tune</span></span>
+            <div><div class="font-bold text-[14px]">Custom Manufacturing</div><div class="text-[12px] text-[#6B7280]">As per your needs</div></div>
+          </div>
+          <div class="feature-hover flex items-center gap-3 reveal delay-3">
+            <span class="ref-icon-box"><span class="material-symbols-outlined text-[24px]">local_shipping</span></span>
+            <div><div class="font-bold text-[14px]">On-Time Delivery</div><div class="text-[12px] text-[#6B7280]">Always on schedule</div></div>
+          </div>
+          <div class="feature-hover flex items-center gap-3 reveal delay-4">
+            <span class="ref-icon-box"><span class="material-symbols-outlined text-[24px]">verified_user</span></span>
+            <div><div class="font-bold text-[14px]">Trusted Partner</div><div class="text-[12px] text-[#6B7280]">Across industries</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Split featuring User's Troughing Idler Frames Photo -->
+      <section class="py-16 bg-white">
+        <div class="max-w-[1160px] mx-auto px-5 grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+          <div class="md:col-span-6 relative reveal reveal-left">
+            <div class="rounded-2xl overflow-hidden shadow-lg border border-gray-100">
+              <img src="images/troughing_idler_frames.jpg" alt="Siddharth Auto Products troughing idler frames with black steel rollers" class="w-full aspect-[16/10] object-cover hover:scale-105 transition-transform duration-700">
+            </div>
+            <div class="sap-float absolute -bottom-4 right-5 bg-[#1E2023] text-white px-5 py-3 rounded-xl shadow-xl border border-[#F5931E]/40">
+              <div class="font-extrabold text-[22px] text-[#F5931E] leading-none" data-count-to="10" data-suffix="+">10+</div>
+              <div class="text-[11px] text-white/75 mt-0.5">Years Experience</div>
+            </div>
+          </div>
+          <div class="md:col-span-6 reveal reveal-right">
+            <span class="ref-eyebrow">About Us</span>
+            <h2 class="font-bold text-[28px] md:text-[34px] text-[#1E2023] mt-1 leading-tight">Siddharth Auto Products</h2>
+            <p class="text-[14.5px] text-[#5F6672] leading-relaxed mt-3">
+              We are a leading manufacturer of custom-sized steel conveyor rollers and troughing idler frame assemblies, delivering reliable, precision-balanced solutions for industrial material handling across India.
+            </p>
+            <div class="grid grid-cols-2 gap-3 mt-5 text-[13px] font-medium text-[#2F3339]">
+              <div class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[18px]">check_circle</span>Custom Roller Lengths</div>
+              <div class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[18px]">check_circle</span>Heavy-Duty Idler Frames</div>
+              <div class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[18px]">check_circle</span>Multi-Lip Dust Sealing</div>
+              <div class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[18px]">check_circle</span>100% Quality Checked</div>
+            </div>
+            <a href="about.html" class="btn-orange-pill mt-6"><span>Know More</span><span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE COMPONENT 1: Product Gallery Showcase Tabs (All 4 Uploaded Images!) -->
+      <section class="py-16 bg-[#F7F7F7] border-y border-gray-100">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+              <span class="ref-eyebrow">Interactive Showcase</span>
+              <h2 class="font-bold text-[28px] md:text-[32px] mt-1">Explore Our Product Range</h2>
+            </div>
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Product showcase tabs">
+              <button type="button" data-prod-tab="0" class="prod-tab px-4 py-2 rounded-full text-[12.5px] font-semibold bg-[#1E2023] text-white transition-all">Black Coated Rollers</button>
+              <button type="button" data-prod-tab="1" class="prod-tab px-4 py-2 rounded-full text-[12.5px] font-semibold bg-white border border-gray-200 text-[#4B5563] hover:border-[#F5931E] transition-all">Troughing Frames</button>
+              <button type="button" data-prod-tab="2" class="prod-tab px-4 py-2 rounded-full text-[12.5px] font-semibold bg-white border border-gray-200 text-[#4B5563] hover:border-[#F5931E] transition-all">Dual-Frame Carrier</button>
+              <button type="button" data-prod-tab="3" class="prod-tab px-4 py-2 rounded-full text-[12.5px] font-semibold bg-white border border-gray-200 text-[#4B5563] hover:border-[#F5931E] transition-all">Matte Heavy-Duty</button>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-6 bg-[#F4F5F7] flex items-center justify-center p-6 min-h-[300px]">
+              <img id="tab-img" src="images/black_coated_rollers_pair.png" alt="Black coated steel conveyor rollers" class="max-h-[300px] w-full object-contain rounded-lg transition-all duration-300">
+            </div>
+            <div class="lg:col-span-6 p-7 md:p-9 flex flex-col justify-between gap-5">
+              <div>
+                <span id="tab-badge" class="inline-block px-3 py-1 rounded-full bg-[#FFF4E6] text-[#E0750B] font-bold text-[11px] uppercase tracking-wider mb-3">Series 01 &bull; Precision Coated</span>
+                <h3 id="tab-title" class="font-bold text-[26px] text-[#1E2023]">Glossy Black Coated Steel Rollers</h3>
+                <p id="tab-desc" class="text-[14px] text-[#5F6672] leading-relaxed mt-2.5">Precision-turned EN8 shafts paired with corrosion-resistant glossy black epoxy-coated steel shells for quiet, long-life operation in dusty industrial plants.</p>
+                <ul id="tab-bullets" class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[13px] text-[#2F3339]">
+                  <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[17px]">check_circle</span>OD: 50 – 219 mm</li>
+                  <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[17px]">check_circle</span>Length: 150 – 2400 mm</li>
+                  <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[17px]">check_circle</span>Epoxy Anti-Rust Coat</li>
+                  <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[17px]">check_circle</span>6204 – 6307 2RS Bearings</li>
+                </ul>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-gray-100">
+                <a href="quote.html" class="btn-orange-pill"><span>Request Quote</span><span class="material-symbols-outlined text-[16px]">arrow_forward</span></a>
+                <a href="products.html" class="text-[13.5px] font-semibold text-[#1E2023] hover:text-[#E0750B]">View All Products &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE COMPONENT 2: Custom Roller Size & Weight Calculator -->
+      <section id="roller-calculator" class="py-16 bg-white">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5">
+              <span class="ref-eyebrow">Interactive Tool</span>
+              <h2 class="font-bold text-[28px] md:text-[32px] leading-tight mt-1">Custom Roller Size &amp; Weight Estimator</h2>
+              <p class="text-[14px] text-[#5F6672] leading-relaxed mt-3">
+                Slide your required diameter and face length to instantly see our recommended shaft size, bearing series, approximate weight, and load rating.
+              </p>
+              <div class="mt-6 space-y-5 bg-[#FAFAFA] p-5 rounded-xl border border-gray-200">
+                <div>
+                  <div class="flex justify-between text-[13px] font-semibold mb-2">
+                    <label for="calc-od">Outer Diameter (OD)</label>
+                    <span id="calc-od-val" class="text-[#E0750B]">108 mm</span>
+                  </div>
+                  <input id="calc-od" type="range" min="38" max="219" value="108" class="sap-range">
+                  <div class="flex justify-between text-[10.5px] text-gray-400 mt-1"><span>38 mm</span><span>127 mm</span><span>219 mm</span></div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-[13px] font-semibold mb-2">
+                    <label for="calc-len">Face Length (L)</label>
+                    <span id="calc-len-val" class="text-[#E0750B]">750 mm</span>
+                  </div>
+                  <input id="calc-len" type="range" min="150" max="2400" step="10" value="750" class="sap-range">
+                  <div class="flex justify-between text-[10.5px] text-gray-400 mt-1"><span>150 mm</span><span>1200 mm</span><span>2400 mm</span></div>
+                </div>
+                <div class="grid grid-cols-2 gap-2 pt-1">
+                  <button type="button" data-finish="Black Epoxy" class="finish-btn py-2 px-3 rounded-lg text-[12px] font-semibold bg-[#1E2023] text-white transition-all">Black Epoxy</button>
+                  <button type="button" data-finish="Industrial Blue" class="finish-btn py-2 px-3 rounded-lg text-[12px] font-semibold bg-white border border-gray-200 text-[#4B5563] transition-all">Industrial Blue</button>
+                  <button type="button" data-finish="Galvanized" class="finish-btn py-2 px-3 rounded-lg text-[12px] font-semibold bg-white border border-gray-200 text-[#4B5563] transition-all">Galvanized</button>
+                  <button type="button" data-finish="Polished Steel" class="finish-btn py-2 px-3 rounded-lg text-[12px] font-semibold bg-white border border-gray-200 text-[#4B5563] transition-all">Polished Steel</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div class="bg-[#1E2023] text-white rounded-2xl p-7 md:p-8 shadow-xl relative overflow-hidden">
+                <div class="absolute -right-12 -top-12 w-40 h-40 rounded-full bg-[#F5931E]/15 blur-2xl pointer-events-none"></div>
+                <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-5">
+                  <div>
+                    <div class="text-[11px] uppercase tracking-[0.14em] text-[#F5931E] font-bold">Estimated Specification</div>
+                    <div id="calc-title" class="font-bold text-[20px] mt-0.5">&Oslash; 108 mm &times; 750 mm &bull; Black Epoxy</div>
+                  </div>
+                  <span class="material-symbols-outlined text-[#F5931E] text-[30px]">precision_manufacturing</span>
+                </div>
+
+                <!-- Dynamic visual roller proportion bar -->
+                <div class="bg-black/30 rounded-xl p-5 mb-6 flex items-center justify-center min-h-[110px]">
+                  <div id="calc-visual-bar" class="rounded-full flex items-center justify-center transition-all duration-300 shadow-lg border-2 border-[#F5931E]/60" style="width: 200px; height: 52px; background: linear-gradient(180deg, #4b5563 0%, #111827 52%, #374151 100%);">
+                    <span id="calc-visual-text" class="text-[11px] font-bold text-white/90 tracking-wider">108 &times; 750 mm</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+                  <div class="bg-white/5 border border-white/10 rounded-lg p-3"><div class="text-[10px] text-white/50 uppercase">Shaft &Oslash;</div><div id="calc-shaft" class="font-bold text-[16px] mt-0.5">25 mm</div></div>
+                  <div class="bg-white/5 border border-white/10 rounded-lg p-3"><div class="text-[10px] text-white/50 uppercase">Bearing</div><div id="calc-bearing" class="font-bold text-[16px] text-[#F5931E] mt-0.5">6205 2RS</div></div>
+                  <div class="bg-white/5 border border-white/10 rounded-lg p-3"><div class="text-[10px] text-white/50 uppercase">Est. Weight</div><div id="calc-weight" class="font-bold text-[16px] mt-0.5">9.8 kg</div></div>
+                  <div class="bg-white/5 border border-white/10 rounded-lg p-3"><div class="text-[10px] text-white/50 uppercase">Load Cap.</div><div id="calc-load" class="font-bold text-[16px] mt-0.5">263 kg</div></div>
+                </div>
+
+                <a id="calc-quote-btn" href="quote.html?spec=108mm+OD+x+750mm+L+(Black+Epoxy)" class="btn-orange-pill w-full py-3">
+                  <span>Quote This Custom Roller Size</span>
+                  <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dark Stats Ribbon -->
+      <section class="bg-[#1E2023] text-white py-12">
+        <div class="max-w-[1160px] mx-auto px-5 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+          <div class="reveal delay-1"><div class="font-extrabold text-[34px] md:text-[42px] text-[#F5931E] leading-none" data-count-to="100" data-suffix="+">100+</div><div class="text-[13px] text-white/75 mt-2">Happy Industrial Clients</div></div>
+          <div class="reveal delay-2"><div class="font-extrabold text-[34px] md:text-[42px] text-[#F5931E] leading-none" data-count-to="10" data-suffix="+">10+</div><div class="text-[13px] text-white/75 mt-2">Years of Experience</div></div>
+          <div class="reveal delay-3"><div class="font-extrabold text-[34px] md:text-[42px] text-[#F5931E] leading-none" data-count-to="10000" data-suffix="+">10,000+</div><div class="text-[13px] text-white/75 mt-2">Rollers Delivered</div></div>
+          <div class="reveal delay-4"><div class="font-extrabold text-[34px] md:text-[42px] text-[#F5931E] leading-none" data-count-to="24" data-suffix=" hr">24 hr</div><div class="text-[13px] text-white/75 mt-2">Quote Turnaround</div></div>
+        </div>
+      </section>
+
+      <!-- 4-Step Manufacturing Workflow -->
+      <section class="py-16 bg-white">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <div class="text-center max-w-xl mx-auto mb-10">
+            <span class="ref-eyebrow">How We Build</span>
+            <h2 class="font-bold text-[26px] md:text-[32px] mt-1">4-Step Precision Process</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="ref-card p-6 relative">
+              <div class="font-extrabold text-[30px] text-[#F5931E]/25 leading-none">01</div>
+              <h3 class="font-bold text-[16px] mt-2">Steel Selection</h3>
+              <p class="text-[13px] text-[#6B7280] mt-1.5 leading-relaxed">IS 2062 / 9295 ERW tubes and EN8 solid bars cut cleanly to custom lengths.</p>
+            </div>
+            <div class="ref-card p-6 relative">
+              <div class="font-extrabold text-[30px] text-[#F5931E]/25 leading-none">02</div>
+              <h3 class="font-bold text-[16px] mt-2">CNC Machining</h3>
+              <p class="text-[13px] text-[#6B7280] mt-1.5 leading-relaxed">Shaft turning, bearing seat boring, flats, threads, and grooves to tight tolerances.</p>
+            </div>
+            <div class="ref-card p-6 relative">
+              <div class="font-extrabold text-[30px] text-[#F5931E]/25 leading-none">03</div>
+              <h3 class="font-bold text-[16px] mt-2">Welding &amp; Sealing</h3>
+              <p class="text-[13px] text-[#6B7280] mt-1.5 leading-relaxed">360&deg; concentric welding with multi-stage labyrinth dust seals and 2RS bearings.</p>
+            </div>
+            <div class="ref-card p-6 relative">
+              <div class="font-extrabold text-[30px] text-[#F5931E]/25 leading-none">04</div>
+              <h3 class="font-bold text-[16px] mt-2">Testing &amp; Finish</h3>
+              <p class="text-[13px] text-[#6B7280] mt-1.5 leading-relaxed">100% runout verification followed by epoxy, powder-coat, or galvanized finishing.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Applications Strip -->
+      <section class="py-14 bg-[#FAFAFA] border-t border-gray-100">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+            <div>
+              <span class="ref-eyebrow">Applications</span>
+              <h2 class="font-bold text-[26px] md:text-[30px] mt-1">Trusted Across Industries</h2>
+            </div>
+            <a href="applications.html" class="text-[13.5px] font-semibold text-[#E0750B] hover:underline">See All Applications &rarr;</a>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <a href="applications.html" class="app-photo-card h-44"><img src="images/troughing_idler_frames.jpg" alt="Mining & Bulk Handling" class="w-full h-full object-cover"><div class="overlay absolute inset-0 flex items-end p-4"><span class="text-white font-semibold text-[14px]">Mining &amp; Bulk</span></div></a>
+            <a href="applications.html" class="app-photo-card h-44"><img src="images/factory_cnc_machining.jpg" alt="Manufacturing" class="w-full h-full object-cover"><div class="overlay absolute inset-0 flex items-end p-4"><span class="text-white font-semibold text-[14px]">Manufacturing</span></div></a>
+            <a href="applications.html" class="app-photo-card h-44"><img src="images/hero_steel_rollers.jpg" alt="Warehousing & Logistics" class="w-full h-full object-cover"><div class="overlay absolute inset-0 flex items-end p-4"><span class="text-white font-semibold text-[14px]">Warehousing</span></div></a>
+            <a href="applications.html" class="app-photo-card h-44"><img src="images/factory_quality_inspection.jpg" alt="Food Processing" class="w-full h-full object-cover"><div class="overlay absolute inset-0 flex items-end p-4"><span class="text-white font-semibold text-[14px]">Food Processing</span></div></a>
+          </div>
+        </div>
+      </section>
+      <section class="py-16 bg-[#FAFAFA] border-y border-gray-100">
+        <div class="max-w-[1160px] mx-auto px-5 reveal">
+          <div class="text-center max-w-xl mx-auto mb-10">
+            <span class="ref-eyebrow">Client Feedback</span>
+            <h2 class="font-bold text-[26px] md:text-[30px] mt-1">Trusted by Plant Engineers Across India</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="ref-card p-6 flex flex-col justify-between gap-4">
+              <div class="flex text-[#F5931E] text-[16px]">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-[13.5px] text-[#4B5563] leading-relaxed">"Siddharth Auto Products delivered 180 custom black-coated rollers for our quarry belt ahead of schedule. Zero vibration and excellent seal life."</p>
+              <div class="pt-3 border-t border-gray-100">
+                <div class="font-bold text-[13.5px] text-[#1E2023]">Rajesh Patel</div>
+                <div class="text-[11.5px] text-[#6B7280]">Plant Head, Gujarat Aggregates</div>
+              </div>
+            </div>
+            <div class="ref-card p-6 flex flex-col justify-between gap-4">
+              <div class="flex text-[#F5931E] text-[16px]">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-[13.5px] text-[#4B5563] leading-relaxed">"Their 3-roll troughing idler frames dropped straight into our existing brackets with exact bolt spacing. Highly reliable team."</p>
+              <div class="pt-3 border-t border-gray-100">
+                <div class="font-bold text-[13.5px] text-[#1E2023]">Mahesh Kulkarni</div>
+                <div class="text-[11.5px] text-[#6B7280]">Procurement Lead, Deccan Conveyors</div>
+              </div>
+            </div>
+            <div class="ref-card p-6 flex flex-col justify-between gap-4">
+              <div class="flex text-[#F5931E] text-[16px]">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-[13.5px] text-[#4B5563] leading-relaxed">"Smooth rotation, clean finish, and fast quotes every time we need replacement rollers of non-standard length."</p>
+              <div class="pt-3 border-t border-gray-100">
+                <div class="font-bold text-[13.5px] text-[#1E2023]">Ankit Verma</div>
+                <div class="text-[11.5px] text-[#6B7280]">Operations Manager, Apex Packaging</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>      <section class="py-16 bg-white">
+        <div class="max-w-[820px] mx-auto px-5 reveal">
+          <div class="text-center mb-9">
+            <span class="ref-eyebrow">FAQ</span>
+            <h2 class="font-bold text-[26px] md:text-[30px] mt-1">Frequently Asked Questions</h2>
+          </div>
+          <div class="space-y-3">
+            <div class="faq-item ref-card overflow-hidden open">
+              <button type="button" aria-expanded="true" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>Can you manufacture rollers in custom diameters and lengths?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">Yes. We specialize in custom-sized steel conveyor rollers ranging from 25 mm to 219 mm OD and 50 mm to 3000 mm face length, built to match your exact belt width, shaft end, and load requirement.</div></div>
+            </div>
+            <div class="faq-item ref-card overflow-hidden">
+              <button type="button" aria-expanded="false" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>Do you supply complete troughing idler frame sets with rollers?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">Yes. We supply both individual replacement rollers and complete 3-roll carrying/troughing idler frame assemblies in standard trough angles (20&deg;, 30&deg;, 35&deg;, 45&deg;) with powder-coated industrial brackets.</div></div>
+            </div>
+            <div class="faq-item ref-card overflow-hidden">
+              <button type="button" aria-expanded="false" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>What coating and bearing options are available?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">Available finishes include matte/glossy black epoxy paint, industrial blue powder coat, zinc galvanized, and polished steel. Bearings include 6201, 6202, 6204, 6205, 6306, and custom sealed series.</div></div>
+            </div>
+            <div class="faq-item ref-card overflow-hidden">
+              <button type="button" aria-expanded="false" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-[14.5px]">
+                <span>How quickly can I get a quotation and dispatch?</span>
+                <span class="faq-icon material-symbols-outlined text-[#E0750B] text-[22px] shrink-0">add</span>
+              </button>
+              <div class="faq-answer"><div class="px-5 pb-4 text-[13.5px] text-[#5F6672] leading-relaxed">We send detailed quotations within 24 business hours. Standard batches typically dispatch within 5–10 working days depending on quantity and custom shaft requirements.</div></div>
+            </div>
+          </div>
+        </div>
+      </section>      <section class="ref-cta-strip text-white">
+        <div class="relative max-w-[1160px] mx-auto px-5 py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+          <div>
+            <h2 class="font-bold text-[21px] md:text-[24px] text-white">Need Custom-Sized Steel Rollers?</h2>
+            <p class="text-[13.5px] text-white/70 mt-1">Get in touch with us for a quick quote and expert assistance.</p>
+          </div>
+          <a href="contact.html" class="btn-orange-pill whitespace-nowrap shrink-0 relative z-10">
+            <span>Contact Us</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-[#1B1C1F] text-white/80">
+      <div class="max-w-[1160px] mx-auto px-5 py-8 flex flex-col md:flex-row items-center justify-between gap-5">
+        <div class="flex items-center gap-2.5 shrink-0">
+          <div class="bg-white rounded-md p-1"><img src="images/logo.png" alt="SAP" class="h-6 w-auto"></div>
+          <div class="leading-tight">
+            <div class="font-bold text-[13px] text-white">Siddharth</div>
+            <div class="text-[10px] text-white/60 -mt-0.5">Auto Products</div>
+          </div>
+        </div>
+        <nav class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[12px] text-white/70">
+          <a href="index.html" class="hover:text-[#F5931E]">Home</a>
+          <a href="about.html" class="hover:text-[#F5931E]">About Us</a>
+          <a href="products.html" class="hover:text-[#F5931E]">Products</a>
+          <a href="applications.html" class="hover:text-[#F5931E]">Applications</a>
+          <a href="why-us.html" class="hover:text-[#F5931E]">Why Us</a>
+          <a href="contact.html" class="hover:text-[#F5931E]">Contact</a>
+          <a href="quote.html" class="hover:text-[#F5931E]">Get a Quote</a>
+        </nav>
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[12px] text-white/75">
+          <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-[#F5931E]">mail</span>info@siddharthautoproducts.in</span>
+          <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[15px] text-[#F5931E]">call</span>+91 98765 43210</span>
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <div class="max-w-[1160px] mx-auto px-5 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-[10.5px] text-white/45 tracking-wide">
+          <span>&copy; 2027 Siddharth Auto Products. All Rights Reserved.</span>
+          <span class="uppercase tracking-[0.12em]">Engineering Solutions for a Smoother Tomorrow</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="app.js?v=4"></script>
+  <script>
+    (function () {
+      // Interactive Showcase Tabs using all 4 uploaded images!
+      var items = [
+        {
+          img: 'images/black_coated_rollers_pair.png',
+          badge: 'Series 01 • Precision Coated',
+          title: 'Glossy Black Coated Steel Rollers',
+          desc: 'Precision-turned EN8 shafts paired with corrosion-resistant glossy black epoxy-coated steel shells for quiet, long-life operation in dusty industrial plants.',
+          bullets: ['OD: 50 – 219 mm', 'Length: 150 – 2400 mm', 'Epoxy Anti-Rust Coat', '6204 – 6307 2RS Bearings']
+        },
+        {
+          img: 'images/troughing_idler_frames.jpg',
+          badge: 'Series 02 • Complete Assembly',
+          title: '3-Roll Troughing Idler Frames',
+          desc: 'Heavy-duty powder-coated industrial blue channel frames fitted with triple black steel rollers for maximum belt support and easy drop-in mounting.',
+          bullets: ['Trough Angles: 20° / 30° / 35°', 'Slotted Mounting Feet', 'Rigid Gusseted Brackets', 'Custom Belt Widths']
+        },
+        {
+          img: 'images/blue_idler_carrier.jpg',
+          badge: 'Series 03 • Heavy Bulk Duty',
+          title: 'Dual-Frame Idler Carrier Sets',
+          desc: 'All-steel powder-coated blue dual-row carrying idler assemblies engineered for high-tonnage quarries, cement plants, coal handling, and aggregates.',
+          bullets: ['Dual-Row Stability', 'High Shock Resistance', 'Corrosion-Proof Finish', 'Bolt-Ready Base']
+        },
+        {
+          img: 'images/matte_black_rollers_trio.png',
+          badge: 'Series 04 • Sealed End Caps',
+          title: 'Matte Black Labyrinth-Seal Rollers',
+          desc: 'Heavy-duty matte black rollers built with multi-lip labyrinth end caps that lock lubricant in and keep abrasive dust, moisture, and fines out.',
+          bullets: ['IP65 Labyrinth Sealing', 'Low Rolling Friction', 'Thick-Wall ERW Tube', 'Zero Maintenance']
+        }
+      ];
+      var tabs = document.querySelectorAll('.prod-tab');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var d = items[parseInt(tab.getAttribute('data-prod-tab'), 10)];
+          tabs.forEach(function (t) { t.className = 'prod-tab px-4 py-2 rounded-full text-[12.5px] font-semibold bg-white border border-gray-200 text-[#4B5563] hover:border-[#F5931E] transition-all'; });
+          tab.className = 'prod-tab px-4 py-2 rounded-full text-[12.5px] font-semibold bg-[#1E2023] text-white transition-all';
+          document.getElementById('tab-img').src = d.img;
+          document.getElementById('tab-badge').textContent = d.badge;
+          document.getElementById('tab-title').textContent = d.title;
+          document.getElementById('tab-desc').textContent = d.desc;
+          document.getElementById('tab-bullets').innerHTML = d.bullets.map(function (b) {
+            return '<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[#F5931E] text-[17px]">check_circle</span>' + b + '</li>';
+          }).join('');
+        });
+      });
+
+      // Interactive Custom Roller Calculator
+      var odEl = document.getElementById('calc-od');
+      var lenEl = document.getElementById('calc-len');
+      var finish = 'Black Epoxy';
+      var finishGradients = {
+        'Black Epoxy': 'linear-gradient(180deg, #4b5563 0%, #0d0e11 52%, #374151 100%)',
+        'Industrial Blue': 'linear-gradient(180deg, #38bdf8 0%, #0369a1 52%, #0284c7 100%)',
+        'Galvanized': 'linear-gradient(180deg, #f3f4f6 0%, #9ca3af 52%, #d1d5db 100%)',
+        'Polished Steel': 'linear-gradient(180deg, #ffffff 0%, #cbd5e1 48%, #94a3b8 100%)'
+      };
+      function updateCalc() {
+        var od = Number(odEl.value);
+        var len = Number(lenEl.value);
+        var wall = od >= 133 ? 4.5 : od >= 89 ? 3.5 : od >= 63 ? 2.6 : 2.0;
+        var shaft = od >= 159 ? 35 : od >= 127 ? 30 : od >= 89 ? 25 : od >= 60 ? 20 : 15;
+        var bearing = shaft >= 35 ? '6307 2RS' : shaft >= 30 ? '6306 2RS' : shaft >= 25 ? '6205 2RS' : shaft >= 20 ? '6204 2RS' : '6202 2RS';
+        var area = Math.PI * (Math.pow(od / 2, 2) - Math.pow(od / 2 - wall, 2));
+        var wt = ((area * len) + Math.PI * Math.pow(shaft / 2, 2) * (len + 100)) * 7.85e-6;
+        var load = Math.round(shaft * shaft * 0.42);
+        document.getElementById('calc-od-val').textContent = od + ' mm';
+        document.getElementById('calc-len-val').textContent = len.toLocaleString() + ' mm';
+        document.getElementById('calc-title').textContent = 'Ø ' + od + ' mm × ' + len.toLocaleString() + ' mm • ' + finish;
+        document.getElementById('calc-shaft').textContent = shaft + ' mm';
+        document.getElementById('calc-bearing').textContent = bearing;
+        document.getElementById('calc-weight').textContent = wt.toFixed(1) + ' kg';
+        document.getElementById('calc-load').textContent = load + ' kg';
+        var bar = document.getElementById('calc-visual-bar');
+        bar.style.width = Math.round(130 + ((len - 150) / 2250) * 230) + 'px';
+        bar.style.height = Math.round(30 + ((od - 38) / 181) * 46) + 'px';
+        bar.style.background = finishGradients[finish];
+        var txt = document.getElementById('calc-visual-text');
+        txt.textContent = od + ' × ' + len + ' mm';
+        txt.style.color = (finish === 'Galvanized' || finish === 'Polished Steel') ? '#1E2023' : '#ffffff';
+        document.getElementById('calc-quote-btn').href = 'quote.html?spec=' + encodeURIComponent(od + 'mm OD x ' + len + 'mm L (' + finish + ', ' + shaft + 'mm shaft, ' + bearing + ')');
+      }
+      odEl.addEventListener('input', updateCalc);
+      lenEl.addEventListener('input', updateCalc);
+      document.querySelectorAll('.finish-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          finish = btn.getAttribute('data-finish');
+          document.querySelectorAll('.finish-btn').forEach(function (b) { b.className = 'finish-btn py-2 px-3 rounded-lg text-[12px] font-semibold bg-white border border-gray-200 text-[#4B5563] transition-all'; });
+          btn.className = 'finish-btn py-2 px-3 rounded-lg text-[12px] font-semibold bg-[#1E2023] text-white transition-all';
+          updateCalc();
+        });
+      });
+      updateCalc();
+    })();
+  </script>
+</body>
+</html>
